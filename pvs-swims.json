@@ -154,7 +154,10 @@
   "/2627tm/MeetResults27-29-pac.zip",
   "/2627tm/MeetResults27-31.zip",
   "/2627tm/MeetResults27-33.zip",
+  "/2627tm/MeetResults27-35.zip",
+  "/2627tm/MeetResults27-36.zip",
   "/2627tm/MeetResults27-37.zip",
+  "/2627tm/MeetResults27-39.zip",
   "/2627tm/MeetResults27-rmsc26.zip"
  ],
  "swims": [
@@ -1286,6 +1289,96 @@
    "cs": 10918,
    "date": "2026-11-14",
    "meet": "PV November Open - Franconia",
+   "ageAtSwim": 10
+  },
+  {
+   "memberId": "5BBB4ECA30F546",
+   "event": "50 Breast",
+   "course": "SCY",
+   "time": "45.80",
+   "cs": 4580,
+   "date": "2026-12-06",
+   "meet": "2026 PV Turkey Claus Showdown",
+   "ageAtSwim": 10
+  },
+  {
+   "memberId": "5BBB4ECA30F546",
+   "event": "100 Back",
+   "course": "SCY",
+   "time": "1:26.58",
+   "cs": 8658,
+   "date": "2026-12-05",
+   "meet": "2026 PV Turkey Claus Showdown",
+   "ageAtSwim": 10
+  },
+  {
+   "memberId": "5BBB4ECA30F546",
+   "event": "100 Free",
+   "course": "SCY",
+   "time": "1:19.03",
+   "cs": 7903,
+   "date": "2026-12-06",
+   "meet": "2026 PV Turkey Claus Showdown",
+   "ageAtSwim": 10
+  },
+  {
+   "memberId": "5BBB4ECA30F546",
+   "event": "100 Breast",
+   "course": "SCY",
+   "time": "1:43.67",
+   "cs": 10367,
+   "date": "2026-12-04",
+   "meet": "2026 PV Turkey Claus Showdown",
+   "ageAtSwim": 10
+  },
+  {
+   "memberId": "5BBB4ECA30F546",
+   "event": "50 Free",
+   "course": "SCY",
+   "time": "34.59",
+   "cs": 3459,
+   "date": "2026-12-05",
+   "meet": "2026 PV Turkey Claus Showdown",
+   "ageAtSwim": 10
+  },
+  {
+   "memberId": "5BBB4ECA30F546",
+   "event": "100 IM",
+   "course": "SCY",
+   "time": "1:29.27",
+   "cs": 8927,
+   "date": "2026-12-04",
+   "meet": "2026 PV Turkey Claus Showdown",
+   "ageAtSwim": 10
+  },
+  {
+   "memberId": "5BBB4ECA30F546",
+   "event": "50 Back",
+   "course": "SCY",
+   "time": "39.37",
+   "cs": 3937,
+   "date": "2026-12-04",
+   "meet": "2026 PV Turkey Claus Showdown",
+   "ageAtSwim": 10
+  },
+  {
+   "memberId": "5BBB4ECA30F546",
+   "event": "50 Back",
+   "course": "SCY",
+   "time": "39.00",
+   "cs": 3900,
+   "date": "2026-12-04",
+   "meet": "2026 PV Turkey Claus Showdown",
+   "ageAtSwim": 10
+  },
+  {
+   "memberId": "5BBB4ECA30F546",
+   "event": "50 Fly",
+   "course": "SCY",
+   "time": "42.77",
+   "cs": 4277,
+   "date": "2026-12-05",
+   "meet": "2026 PV Turkey Claus Showdown",
    "ageAtSwim": 10
   }
  ]
