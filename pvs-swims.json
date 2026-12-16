@@ -159,6 +159,9 @@
   "/2627tm/MeetResults27-37.zip",
   "/2627tm/MeetResults27-38.zip",
   "/2627tm/MeetResults27-39.zip",
+  "/2627tm/MeetResults27-40.zip",
+  "/2627tm/MeetResults27-41.zip",
+  "/2627tm/MeetResults27-43.zip",
   "/2627tm/MeetResults27-rmsc26.zip"
  ],
  "swims": [
@@ -1381,6 +1384,76 @@
    "date": "2026-12-05",
    "meet": "2026 PV Turkey Claus Showdown",
    "ageAtSwim": 10
+  },
+  {
+   "memberId": "CC769BD9092040",
+   "event": "50 Back",
+   "course": "SCY",
+   "time": "34.24",
+   "cs": 3424,
+   "date": "2026-12-13",
+   "meet": "2026 Katie Ledecky Invitational",
+   "ageAtSwim": 12
+  },
+  {
+   "memberId": "CC769BD9092040",
+   "event": "100 Breast",
+   "course": "SCY",
+   "time": "1:17.87",
+   "cs": 7787,
+   "date": "2026-12-12",
+   "meet": "2026 Katie Ledecky Invitational",
+   "ageAtSwim": 12
+  },
+  {
+   "memberId": "CC769BD9092040",
+   "event": "50 Breast",
+   "course": "SCY",
+   "time": "35.96",
+   "cs": 3596,
+   "date": "2026-12-11",
+   "meet": "2026 Katie Ledecky Invitational",
+   "ageAtSwim": 12
+  },
+  {
+   "memberId": "CC769BD9092040",
+   "event": "100 IM",
+   "course": "SCY",
+   "time": "1:10.27",
+   "cs": 7027,
+   "date": "2026-12-13",
+   "meet": "2026 Katie Ledecky Invitational",
+   "ageAtSwim": 12
+  },
+  {
+   "memberId": "CC769BD9092040",
+   "event": "200 Breast",
+   "course": "SCY",
+   "time": "2:49.44",
+   "cs": 16944,
+   "date": "2026-12-11",
+   "meet": "2026 Katie Ledecky Invitational",
+   "ageAtSwim": 12
+  },
+  {
+   "memberId": "CC769BD9092040",
+   "event": "50 Free",
+   "course": "SCY",
+   "time": "28.01",
+   "cs": 2801,
+   "date": "2026-12-12",
+   "meet": "2026 Katie Ledecky Invitational",
+   "ageAtSwim": 12
+  },
+  {
+   "memberId": "CC769BD9092040",
+   "event": "50 Fly",
+   "course": "SCY",
+   "time": "31.13",
+   "cs": 3113,
+   "date": "2026-12-11",
+   "meet": "2026 Katie Ledecky Invitational",
+   "ageAtSwim": 12
   }
  ]
 }
